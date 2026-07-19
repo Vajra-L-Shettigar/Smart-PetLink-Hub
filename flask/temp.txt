@@ -1,0 +1,20 @@
+Python 3.13.3
+http://127.0.0.1:5005/recommend/692d2716fd0702989500f639(userid)
+
+--Steps
+
+open server folder in command prompt
+then install required libraries -- npm i
+then activate database server -- nodemon
+
+then open flask folder in command prompt
+then create virtual environment -- py -m venv env 
+then activate virtual environment -- env\Scripts\activate
+then install required libraries -- pip install -r requirements.txt
+then run flask server -- python app.py
+
+-------------------------------
+cd flask
+env\Scripts\activate
+python app.py
+-------------------------------
